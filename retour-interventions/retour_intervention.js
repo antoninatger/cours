@@ -10,6 +10,7 @@ const INTERVENTION_BILAN_MAP = {
   "Fake News et esprit critique": "https://antoninatger.github.io/interventions/retours/bilans/bilan-fake-news-niveau1.html",
   "Désinformation, au-delà de la Fake News": "https://antoninatger.github.io/interventions/retours/bilans/bilan-fake-news-niveau2.html",
   "Fake News, influenceurs et esprit critique": "https://antoninatger.github.io/interventions/retours/bilans/bilan-formation-influenceurs.html",
+  "Arnaques en ligne": "https://antoninatger.github.io/interventions/retours/bilans/bilan-arnaques-en-ligne.html",
   "Rhétorique et esprit critique": "https://antoninatger.github.io/interventions/retours/bilans/bilan-rhetorique.html",
   "Fake News et écologie": "https://antoninatger.github.io/interventions/retours/bilans/bilan-fake-news-ecologie.html",
 };
